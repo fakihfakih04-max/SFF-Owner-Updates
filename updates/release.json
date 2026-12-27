@@ -2,13 +2,13 @@
   "manifest": {
     "schema": 1,
     "product": "SFF-OWNER-ONLINE",
-    "build": 3,
+    "build": 4,
     "version": "2.6",
-    "artifact": "sff-owner-build-3.zip",
-    "size": 244126,
-    "sha256": "bec33cd71590ea57333b1bc8b9da0ccf1bb8665b77a24928feb3e8fe1dc38943",
+    "artifact": "sff-owner-build-4.zip",
+    "size": 250678,
+    "sha256": "f54f8d21828cfba63f6f7b102b9d1a263b4d76246eccc8eb5e6b62de79b3035a",
     "files": {
-      "owner.py": "1e1ee8009542145886fab617ee54ef74d0c7c53faaa73220b26f294b7cff6311",
+      "owner.py": "2145437099ec7f064d043d7cd949739637f0fa7b76ad42687313ac4eb84e9693",
       "security.py": "48e058ed8625565dc51e35848bfdb92d5d7e9c51df7fc17523779fba5ca1bb0c",
       "pin_store.py": "62d9a4dfa53beed27799728fb5561953b05496e1a9b9154d1cd6151598d882fd",
       "app_icon_180.png": "6fd5723f24f286d4d1394593440a8ed8c088ab0c1a7fc444f959bec83b79d45c",
@@ -16,5 +16,5 @@
       "app_icon_512.png": "129bb4d5678b41abd9e05ec13220dce5e0ae570c7615751d0f9f71653bb1a70f"
     }
   },
-  "signature": "g1FM6ze7Q/ZR86GW3gZSx7/2zUiwS1wIkTWDQMYkVdcSHGAkqSqEm2YUIeh4tG9EtiPUDTyx5yOrhP5FPJCpNsO+pzAH0FvYPeCOBYzFnqDmrCE5G6QW+ZNxIHHUr0ZI5YQvtUzXP92qP+E8GJFPGP1jCSHREU/mZ8v0Cv5xiWFRroe/HlZAl3zowHzQugCFiFZt/kLlcpEeB4teFjba3imhC7UgyxbYtj1eS33b0NMr2bMLhzAaM05PD1uGSTXf8WI16ny0lslNLqn124agTe6lU/6O80yVYnG6knBVQpvPbEzbikU1ZFFJa31nkUuthZ7lBKWkuGLvtVTPlkCUqSI1G0FuawI1cfFwJSqsbe9vF5qsZ0n+jF+ZJkSPWx5B7jgE5T8Us9GWgp1PxMimKwL+iWs0zGyDUxWOsyIefPp+zCD9Brwt6p2ZDSFyhPbijp+B/BTnEH4xD0A0gqZI/2J8UgrJgXVNtvH0cq7CSFk/cmzSr7IMSyWR2PNHqC0R"
+  "signature": "YVFLHNFJmSTZPyH/oSLMDbA9Dst0QA7d+nb9zfbDxB0s2VqnE3ntyTh9C/GhtZc6IpVs38xy/ctEjy/Ttq5Wi4vH8UK2UiqpaZzZltTQ+luyJvdR48PZXQxMv9gNNFHfg+1TyBQrd78kzw8LCw05i0fcw5jiPxqQqkKoEPdOBai1nHzyTYOyb0JF/dPk1aIP9HfV22yO3Fj/npBVKBK1Iw+IuvkxnhDbVbjdGZ/BKrPOEEpdu2Q5bH0S4O41Iafdgng+OLrEk6TPzXIVCCoPb2x0VwzdRtK2E79+NzfZIjNqsTeD6F6SZxMdNNovIIVF8qOj7oB/8lU2S9ck+Md5YcFUkUCJnRZBIHwzoQ622uXFLRPPdTjyXzT91uxL+HOWIcF2jU624Mib4ajtP+eRO4MSZyxvYJ3ZiKdiincke7M9g5RbGRb2VcjCwUUU9DdARPpeXWHWkj6qx2iAT6Ou0Q/Cnw9aHSUOKvuVUhuxSqIGbR566C0UNMJvMYnWy5WN"
 }
