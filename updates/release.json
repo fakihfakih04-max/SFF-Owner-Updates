@@ -2,13 +2,13 @@
   "manifest": {
     "schema": 1,
     "product": "SFF-OWNER-ONLINE",
-    "build": 4,
-    "version": "2.6",
-    "artifact": "sff-owner-build-4.zip",
-    "size": 250678,
-    "sha256": "f54f8d21828cfba63f6f7b102b9d1a263b4d76246eccc8eb5e6b62de79b3035a",
+    "build": 6,
+    "version": "3.7",
+    "artifact": "sff-owner-build-6.zip",
+    "size": 260670,
+    "sha256": "0bd5ae8a0a48b2b848ffc391e14bd66ba8341ad5f9712e36a827f9b4ee642bcf",
     "files": {
-      "owner.py": "2145437099ec7f064d043d7cd949739637f0fa7b76ad42687313ac4eb84e9693",
+      "owner.py": "7dda289bd5a3d7d5ffaf86c1d12125732ed04f22a3d2d391f165d9255e0c6921",
       "security.py": "48e058ed8625565dc51e35848bfdb92d5d7e9c51df7fc17523779fba5ca1bb0c",
       "pin_store.py": "62d9a4dfa53beed27799728fb5561953b05496e1a9b9154d1cd6151598d882fd",
       "app_icon_180.png": "6fd5723f24f286d4d1394593440a8ed8c088ab0c1a7fc444f959bec83b79d45c",
@@ -16,5 +16,5 @@
       "app_icon_512.png": "129bb4d5678b41abd9e05ec13220dce5e0ae570c7615751d0f9f71653bb1a70f"
     }
   },
-  "signature": "YVFLHNFJmSTZPyH/oSLMDbA9Dst0QA7d+nb9zfbDxB0s2VqnE3ntyTh9C/GhtZc6IpVs38xy/ctEjy/Ttq5Wi4vH8UK2UiqpaZzZltTQ+luyJvdR48PZXQxMv9gNNFHfg+1TyBQrd78kzw8LCw05i0fcw5jiPxqQqkKoEPdOBai1nHzyTYOyb0JF/dPk1aIP9HfV22yO3Fj/npBVKBK1Iw+IuvkxnhDbVbjdGZ/BKrPOEEpdu2Q5bH0S4O41Iafdgng+OLrEk6TPzXIVCCoPb2x0VwzdRtK2E79+NzfZIjNqsTeD6F6SZxMdNNovIIVF8qOj7oB/8lU2S9ck+Md5YcFUkUCJnRZBIHwzoQ622uXFLRPPdTjyXzT91uxL+HOWIcF2jU624Mib4ajtP+eRO4MSZyxvYJ3ZiKdiincke7M9g5RbGRb2VcjCwUUU9DdARPpeXWHWkj6qx2iAT6Ou0Q/Cnw9aHSUOKvuVUhuxSqIGbR566C0UNMJvMYnWy5WN"
+  "signature": "diSMJ62o3xG8wSIkFOi68a33FG5QbguhzE/6wEnJN1s8sH4hpJBc73x88I29KtaB/APo5gBVgmexmu8XimqeeOH2Qp6O7C+CpMFTdjlOWIBAbrLQM20b9kvCksB0L6ZFHSiBRSSS9FVHu3m/RdlcQhxjnr8RgszGhgx0ABYOUicI1g4PXmxoeND/F6hvpo/xAaeKFnpfGuKDXrgvX+hpXd8xAO+9ymJvIiwKP0RI5u8dgsINrwkkpXwXEQjrTXTGRYOSvM4jTLspQExxPSP4B2IP+b/X2yW4bhYQfYRq4rZzMuknoO3hk9Fw0uReEafz+oCrTJoysfpqvuYpnDk7warrewhH4YpmNSDbfwrMHREe0fcu11Dar+nGnslU9uuIFHHTjTfXr8XAKQCV35JFSSVK9xLyKX42294hfa44iyUtmyVK45wgBzWSlNJyv9535rqj9ZpnyGVC+S2p3CYfBIoX1kZEt4ut0ilomC7cGPRneVwWhs5rfFGs5qQgtpLc"
 }
