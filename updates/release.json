@@ -2,11 +2,11 @@
   "manifest": {
     "schema": 1,
     "product": "SFF-OWNER-ONLINE",
-    "build": 9,
-    "version": "4.1",
-    "artifact": "sff-owner-build-9.zip",
+    "build": 11,
+    "version": "2.9",
+    "artifact": "sff-owner-build-11.zip",
     "size": 279635,
-    "sha256": "fdb8e7874a6f08a265a373ce1b17f0bb22ba79985228f049bd6e0bb9d5f9d93a",
+    "sha256": "7e22dca2de324fe1bebc38f844efdb02a27c6ea7b9f5595ebe84f14c6e228ec3",
     "files": {
       "owner.py": "8609ea56e6701989b84feec9376757c8cd49ba44428d41253b8f5132b0eb54a2",
       "security.py": "48e058ed8625565dc51e35848bfdb92d5d7e9c51df7fc17523779fba5ca1bb0c",
@@ -16,5 +16,5 @@
       "app_icon_512.png": "129bb4d5678b41abd9e05ec13220dce5e0ae570c7615751d0f9f71653bb1a70f"
     }
   },
-  "signature": "i/Inu+HlCavlOMsY10Ei03yBNNIYJYfs4i98NO8sCuIUkJY9NbwgrCUr5x+NJDtaltIBf3MowUYQBdkTdOHuLuwzMjhR9Uj44fGKGX4Np43PgpM3shc0beNES0r5u7F22Q/zMDtX6dL/HkWgRihU90ohURiWDyExomdB7bFRgISKK0OEq4WGBBQAvESCPRP4YfjXOJobneRuJw0v5e/yF94uBqWz2c5JCRY5c/o8xH6FhGhzoRFvanGMmoarsljFLshZVz0qLKNzHxAuV5Rp15OIRedzSzTcxS44TiFjFndH11qnazrEHLE5lD/YFMCqsO7vmG9NpllP7lReIvpm3zeTOoYL0LjYz+ncbxO2kabvZyypiIGMSu4/JL2ZsvEV/AOGxpzYnwUvO7HXpHrQuyE7envC0QQ2Oh5le2pd6IlwGUJyGn9QPoLKyw6VAgMJGo2RWC08Wb8tf+esQG0aSYDlws1nSFEOxv+B3OT2Pc7jWikH2quZCBIL0o6zclsE"
+  "signature": "I6w/STg0ZvAO5SaQSbTyR8kgTBJ7p38T4TvDYydhSiHvacQIxSMGKv/9Bu9haWcjdE92VYb24bkPVke3O3dSVj1eljyxcsM9yY0SJe2m9SFlUUcjaEaPaLEaD7LIZ1ej88dyedAtVvtVUNYw80lLoTpbicUGy5j8/Y8HCI4cM4Ktl0P/9TU8Injqevlo2BnXgCx6d/hHNQYA2lU1KZq3+yRz1rFe/tAZvn2KmapcwXW9uGKEFXA6/b3y6PAi9M0nM3rmJBamV/Ed0o6EOCY+QzY6QR/mmRmvfisYLhILYXWMjf2QJetGiLV0rb2U09mfHUzMpiGLnMiS1V9IU8p2r7VEQK2X7SpYtCuaLe/25dqA8J+GshMB4QnA6dYmLc3OXgqyt14n7WLy9kqdStlyohLGCVRuFEuHJvgrNqNtsc2Cv0Relu+qFtKL7QsHGNw9WOxUSkwd1FbNoFXL0brRtBcbr/2gfF/1NQ6TWJPNo2qwWttCfDy6Azb1XAEy68vI"
 }
