@@ -2,13 +2,13 @@
   "manifest": {
     "schema": 1,
     "product": "SFF-OWNER-ONLINE",
-    "build": 2,
-    "version": "2.5",
-    "artifact": "sff-owner-build-2.zip",
-    "size": 228670,
-    "sha256": "998f2e0d8327dd54b2b829857f19d5a60b31f29f017348d52261427f1f4cd0b4",
+    "build": 3,
+    "version": "2.6",
+    "artifact": "sff-owner-build-3.zip",
+    "size": 244126,
+    "sha256": "bec33cd71590ea57333b1bc8b9da0ccf1bb8665b77a24928feb3e8fe1dc38943",
     "files": {
-      "owner.py": "8d1f790aeea6fe4404d67e3821c33203b21df9b923c01fbbdf1a577a9dd57efa",
+      "owner.py": "1e1ee8009542145886fab617ee54ef74d0c7c53faaa73220b26f294b7cff6311",
       "security.py": "48e058ed8625565dc51e35848bfdb92d5d7e9c51df7fc17523779fba5ca1bb0c",
       "pin_store.py": "62d9a4dfa53beed27799728fb5561953b05496e1a9b9154d1cd6151598d882fd",
       "app_icon_180.png": "6fd5723f24f286d4d1394593440a8ed8c088ab0c1a7fc444f959bec83b79d45c",
@@ -16,5 +16,5 @@
       "app_icon_512.png": "129bb4d5678b41abd9e05ec13220dce5e0ae570c7615751d0f9f71653bb1a70f"
     }
   },
-  "signature": "j4FChrqqVK7mQB4R0J8uVQ9pNsjPz5xFHm3mZJBzdSFDc/DVGObcUSkZmwodmFLWB1A98911658jlfxyNHybrMvvQmE9zKE2h2u2U3WQNof6JNxSS5Rg0w373ALBStfr3HhdIlIUI+Tza3sbbwYAc1rmbmlkO1sJVNXEFZwpXusbbZ2K4ZuPkbiRKIdek4ZaLlZJzDOtX4Qk3z5tgU0lpAmM0dsyIhtc54wZ8A6XibC+lsOycLK9WLRiqyQom5Ut6bq5/Szlqj5ejtpxr5DdJaKAqQ87zS1x3v3oJS4NpMpA64bkhj7Jc9qOBWUq6cF4rsEt2EMq/uWM2iQduf/SqgOLP+wPIrLJQT1JCEz9bWn0KQ+N1KYNQ+jpeJmOncmsCTf92v/tCExzBHzVLFlVQqYc6/W7Gx+1w3Ei2lXMJxM3/gEb650gFvY862hoZYhjx8tUD02k2pn4IHy5yc5um3khZwHnxWhUyl4yL9H6fWiTqT8sCsKUHoI/5CTW70fI"
+  "signature": "g1FM6ze7Q/ZR86GW3gZSx7/2zUiwS1wIkTWDQMYkVdcSHGAkqSqEm2YUIeh4tG9EtiPUDTyx5yOrhP5FPJCpNsO+pzAH0FvYPeCOBYzFnqDmrCE5G6QW+ZNxIHHUr0ZI5YQvtUzXP92qP+E8GJFPGP1jCSHREU/mZ8v0Cv5xiWFRroe/HlZAl3zowHzQugCFiFZt/kLlcpEeB4teFjba3imhC7UgyxbYtj1eS33b0NMr2bMLhzAaM05PD1uGSTXf8WI16ny0lslNLqn124agTe6lU/6O80yVYnG6knBVQpvPbEzbikU1ZFFJa31nkUuthZ7lBKWkuGLvtVTPlkCUqSI1G0FuawI1cfFwJSqsbe9vF5qsZ0n+jF+ZJkSPWx5B7jgE5T8Us9GWgp1PxMimKwL+iWs0zGyDUxWOsyIefPp+zCD9Brwt6p2ZDSFyhPbijp+B/BTnEH4xD0A0gqZI/2J8UgrJgXVNtvH0cq7CSFk/cmzSr7IMSyWR2PNHqC0R"
 }
