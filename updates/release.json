@@ -2,13 +2,13 @@
   "manifest": {
     "schema": 1,
     "product": "SFF-OWNER-ONLINE",
-    "build": 12,
-    "version": "4.5",
-    "artifact": "sff-owner-build-12.zip",
-    "size": 293906,
-    "sha256": "2ddf2dd5736dbd43fc251d88a448f3bf45443f1bcff6ba27331c323cb0d1391c",
+    "build": 13,
+    "version": "4",
+    "artifact": "sff-owner-build-13.zip",
+    "size": 296564,
+    "sha256": "7315930cc95377b362aaadee070499ff0fd26a6e533887c6eaba4863f5118376",
     "files": {
-      "owner.py": "6df97ec3f4339a56af9b6144412f5122fef6e5a850fc038514edf5ac3a27cfbc",
+      "owner.py": "b169b481cab6dd3953d5a22ff944f05b141b0c4bfd5c5c67bc70e508b36d938d",
       "security.py": "48e058ed8625565dc51e35848bfdb92d5d7e9c51df7fc17523779fba5ca1bb0c",
       "pin_store.py": "62d9a4dfa53beed27799728fb5561953b05496e1a9b9154d1cd6151598d882fd",
       "app_icon_180.png": "6fd5723f24f286d4d1394593440a8ed8c088ab0c1a7fc444f959bec83b79d45c",
@@ -16,5 +16,5 @@
       "app_icon_512.png": "129bb4d5678b41abd9e05ec13220dce5e0ae570c7615751d0f9f71653bb1a70f"
     }
   },
-  "signature": "Sx5l9aHmMGhPLsG0mS1KzlVqKzj87L95XffXnrwfroyqLuFr96OurOGVw6kFrG7PZH1AhKM+cgXEqfinzC3t/VsQBw9O24G/2oX+EyXgl4a85fKYpfiHRzjsc8NKO0b39RV/dvlxOqD9CpQEErLMqIfgHZacqzvsYNp2n6pfxnTGeFvmgGKlp63Lygm6bsElaOscFytEmQpYjYHCpAv7ZXRsiJ2YSoHyzNhJCkNrYiIFAHryFY5FBP4u+DzofKhEwwjdLPPXLH6AxVz7y82Fvg+rcDqe/sOjlqbBZU15giSMyuGR6UNsshlb3HTsh/N84yJopHGCW6s6zK8lGjLOt95t+5q46z7oH+zJM+SoJ54XkrQYo3L3jnFQfzdWJHWSd6kFqBPbMgoIyNsvcJXStMBffuBhj8F5Anrm0O76qoHcm03Y9/G31uXlh8sVw3bdwe1QetJ6HJJyq6slMRcnJiWG9jJd3wyYY1BP41mO83bF1lOtyf6b8W+q/t3uLQkI"
+  "signature": "CWPpGN0zAf/B6Ch463tYH+PKSyxVH6wD+8wgupxeh3eh8J3ozK/8EpYdagCbky/kS1AjLi35/MUuZREMLSOmBKebZBtLKRJT/Gwuz1co+ylhlg6Best4e/jy7A9brYyuVkKGesZhiwYqN6BOUqcZogQ6h0TODPzXwSV09pS0nihpW3qhcKNP0Abya6wXjznf4aJtPDtxcWOpO3xBWTFxSoZGRoR3LxNi6BHJRa6pkttJLYKhPzh2pLyaMggdtV7S7POOONFDSC1AIznIsdOJ+hCrZ8CiG3gfYqKos7Q0e8S/M+Vk/GKWeHPWLgDkcmhFeSJAVN4vm68kMhYfjgMtTanprgmNKVZtPtcMi4cz5xKvCSpB9HjlHokZY+CVZHIL8W0qC37Av3nuaBPygkIDfbu033UVMkzQJKnWq5KK5aMh7usvPllAzK5T1GbRN7R41/DgWTiPfYc5JaVjOI8NzkDET21cwFdi64XbyyWKh6R2Bgu2uj1MnSJOjQ9n0LE/"
 }
